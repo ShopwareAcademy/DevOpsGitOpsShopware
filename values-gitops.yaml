@@ -1,5 +1,5 @@
 shopware:
-  replicas: 1
+  replicas: 2
   env:
     APP_URL: "http://shopware-gitops.localhost"
 

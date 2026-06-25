@@ -23,10 +23,11 @@ The most important files to compare are:
 - `Chart.yaml`
 - `values.yaml`
 - `values-gitops.yaml`
-- `values-production.yaml`
 - `templates/`
 
 `values-gitops.yaml` is the main lab-specific values file. It changes the local hostname to `shopware-gitops.localhost` and keeps the GitOps deployment separate from the raw Kubernetes and Helm labs.
+
+This lab intentionally uses only `values.yaml` and `values-gitops.yaml`. If you copied a `values-production.yaml` file from another chart state, remove it from this reference repository because ArgoCD does not use it in the lab.
 
 This repository does not contain the ArgoCD `Application` manifest. In the lab, that manifest is created separately in the local `argocd-control` folder and applied with `kubectl`. This keeps the watched deployment repository focused on the desired Shopware state.
 
